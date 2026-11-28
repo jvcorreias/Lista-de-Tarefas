@@ -20,6 +20,7 @@ Java 21, Spring Boot 4.2.0, Spring Data JPA, PostgreSQL, Maven
 Inicialmente: http://localhost:8080/tarefas
 
 Métodos:
+
 GET:
   - raiz: lista todas as tarefas;
   - /{id}: busca uma tarefa pelo id;
@@ -28,6 +29,15 @@ GET:
 POST:
   - raiz: basta dar o nome de uma tarefa que ela será criada, o id é gerado automaticamente pelo banco e concluido é sempre iniciado como "false".
   (Fiz uma validação para que títulos vazios não possam criar tarefas, resultando em erro 400)
+
+Exemplo de POST em JSON:
+```json
+{
+
+  "titulo": "estudar Cálculo 3"
+
+}
+``` 
 
 PUT: 
   - /{id}/alterar: muda o atributo concluido de false para true ou de true para false, a depender de em qual estado a atividade do id dado está atualmente.
@@ -46,16 +56,6 @@ DELETE:
   Adicionar nova tarefa à lista
   
 <img width="786" height="282" alt="post-comer-cenouras-id-6" src="https://github.com/user-attachments/assets/d866f6f8-6a4d-4baa-b5ac-b6352d660e24" />
-
-### Exemplo de POST em JSON:
-{
-
-  "titulo": "estudar Cálculo 3"
-
-}
-
-<br>
-<br>
 
   Alterar estado da conclusão de uma tarefa
   
