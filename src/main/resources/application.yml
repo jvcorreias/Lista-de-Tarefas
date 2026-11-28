@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: tarefas
+  datasource:
+    password: "SenhaSuperSegura#2026"
+    username: postgres
+    url: jdbc:postgresql://localhost:5432/tarefas_db
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+
+
